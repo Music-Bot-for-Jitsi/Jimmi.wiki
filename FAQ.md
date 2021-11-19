@@ -8,7 +8,7 @@ This is due to [Cross-Origin Resource Sharing (CORS)](https://developer.mozilla.
 
 #### Q: Why is my music playback not working?
 
-Please make sure you have the browser extension installed. Also, you are supposed to join the room via direct url at the moment, because of a browser security feature which disallows music playback if you haven't interacted with the site before. If you are facing any issues, please open [jimmi.xyz](https://jimmi.xyz) in a new tab or reload the page (this step is important!) and reconnect by typing in your conference location again.
+Please make sure you have the browser extension installed. Also, you are not supposed to join the room via direct url at the moment, because of a browser security feature which disallows music playback if you haven't interacted with the site before. If you are facing any issues, please open [jimmi.xyz](https://jimmi.xyz) in a new tab or reload the page (this step is important!) and reconnect by typing in your conference location again.
 
 If the issue continues to exist, please have a look in your browser console and report it.
 
